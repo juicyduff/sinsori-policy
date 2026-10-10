@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-01T15:25:41Z",
+  "version": "2026-10-10T15:41:25Z",
   "categories": [
     {
       "id": "ajae",
@@ -2610,6 +2610,186 @@
       "popularity": 3,
       "dateAdded": "2026-10-02",
       "batch": 3
+    },
+    {
+      "id": "j425",
+      "category": "ajae",
+      "q": "결정을 못 하고 망설이는 우유는?",
+      "a": "우유부단",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j426",
+      "category": "wordplay",
+      "q": "스님이 제일 좋아하는 차는?",
+      "a": "승합차",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j427",
+      "category": "ajae",
+      "q": "이가 빠진 사람이 가는 나라는?",
+      "a": "이탈리아",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j428",
+      "category": "ajae",
+      "q": "생각이 가장 많은 동물은?",
+      "a": "곰",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j429",
+      "category": "ajae",
+      "q": "이가 아픈 사람이 가장 싫어하는 숫자는?",
+      "a": "2",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j430",
+      "category": "nonsense",
+      "q": "소금이 길에서 쓰러지면?",
+      "a": "짠하다",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j431",
+      "category": "bujang",
+      "q": "부장님이 이사를 가면 생기는 일은?",
+      "a": "이사가 된다",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j432",
+      "category": "wordplay",
+      "q": "거미가 일하는 곳은?",
+      "a": "웹사이트",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j433",
+      "category": "nonsense",
+      "q": "길 가던 말이 깜짝 놀라 한 말은?",
+      "a": "말도 안 돼",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j434",
+      "category": "wordplay",
+      "q": "불이 났을 때 가장 먼저 달려오는 가수는?",
+      "a": "소방차",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j435",
+      "category": "bujang",
+      "q": "회의가 길어질 때 직원들에게 생기는 마음은?",
+      "a": "회의감",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j436",
+      "category": "wordplay",
+      "q": "구구단을 잘 외우는 새는?",
+      "a": "비둘기",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j437",
+      "category": "bujang",
+      "q": "지각한 직원 때문에 사무실에서 일어난 일은?",
+      "a": "지각변동",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j438",
+      "category": "nonsense",
+      "q": "스키장에서 사기를 치면?",
+      "a": "눈속임",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j439",
+      "category": "nonsense",
+      "q": "달이 가장 좋아하는 간식은?",
+      "a": "달고나",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j440",
+      "category": "nonsense",
+      "q": "닭이 공포 영화를 보면 생기는 것은?",
+      "a": "닭살",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j441",
+      "category": "ajae",
+      "q": "비 오는 날 가장 신나는 가수는?",
+      "a": "비",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j442",
+      "category": "nonsense",
+      "q": "세상에서 가장 뜨거운 나라는?",
+      "a": "불가리아",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j443",
+      "category": "wordplay",
+      "q": "염소가 소개팅에서 자신 있게 한 말은?",
+      "a": "저 매애력 있죠?",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
+    },
+    {
+      "id": "j444",
+      "category": "wordplay",
+      "q": "달걀이 가장 싫어하는 요일은?",
+      "a": "프라이데이",
+      "popularity": 3,
+      "dateAdded": "2026-10-11",
+      "batch": 4
     }
   ]
 }
