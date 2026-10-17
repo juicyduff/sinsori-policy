@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-10T15:41:25Z",
+  "version": "2026-10-17T10:08:32Z",
   "categories": [
     {
       "id": "ajae",
@@ -2790,6 +2790,24 @@
       "popularity": 3,
       "dateAdded": "2026-10-11",
       "batch": 4
+    },
+    {
+      "id": "j445",
+      "category": "nonsense",
+      "q": "개가 사람을 가르치면?",
+      "a": "개인교습",
+      "popularity": 3,
+      "dateAdded": "2026-10-17",
+      "batch": 5
+    },
+    {
+      "id": "j446",
+      "category": "ajae",
+      "q": "곰이 쑥을 먹고 한 말은?",
+      "a": "쑥스럽다",
+      "popularity": 3,
+      "dateAdded": "2026-10-17",
+      "batch": 5
     }
   ]
 }
