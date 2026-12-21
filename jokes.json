@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-17T10:08:32Z",
+  "version": "2026-12-21T01:50:55Z",
   "categories": [
     {
       "id": "ajae",
@@ -2808,6 +2808,510 @@
       "popularity": 3,
       "dateAdded": "2026-10-17",
       "batch": 5
+    },
+    {
+      "id": "j447",
+      "category": "wordplay",
+      "q": "버스가 노래를 하면?",
+      "a": "버스킹",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j448",
+      "category": "wordplay",
+      "q": "밥이 하늘에 떠 있으면?",
+      "a": "공기밥",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j449",
+      "category": "ajae",
+      "q": "오리가 길을 잃으면?",
+      "a": "오리무중",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j450",
+      "category": "wordplay",
+      "q": "비둘기가 좋아하는 수학은?",
+      "a": "구구단",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j451",
+      "category": "wordplay",
+      "q": "소금이 깜짝 놀라서 하는 말은?",
+      "a": "짜잔",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j452",
+      "category": "wordplay",
+      "q": "사자가 마트에서 외친 말은?",
+      "a": "사자",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j453",
+      "category": "wordplay",
+      "q": "콩이 노래 실력을 겨루는 대회는?",
+      "a": "콩쿠르",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j454",
+      "category": "nonsense",
+      "q": "오이가 제일 좋아하는 숫자는?",
+      "a": "52",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j455",
+      "category": "wordplay",
+      "q": "토끼가 머리 빗을 때 쓰는 도구는?",
+      "a": "래빗",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j456",
+      "category": "nonsense",
+      "q": "달이 제일 잘하는 운동은?",
+      "a": "달리기",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j457",
+      "category": "ajae",
+      "q": "미국에 비가 내리면?",
+      "a": "유에스비",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j458",
+      "category": "nonsense",
+      "q": "가장 지루한 중학교는?",
+      "a": "로딩중",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j459",
+      "category": "nonsense",
+      "q": "가장 억울한 도형은?",
+      "a": "원통",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j460",
+      "category": "bujang",
+      "q": "할아버지가 가장 좋아하는 돈은?",
+      "a": "할머니",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j461",
+      "category": "nonsense",
+      "q": "가장 사이좋은 음료수는?",
+      "a": "사이다",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j462",
+      "category": "ajae",
+      "q": "꿀벌이 숙제를 안 해 오면 받는 것은?",
+      "a": "벌점",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j463",
+      "category": "ajae",
+      "q": "말이 장난을 치면?",
+      "a": "말장난",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j464",
+      "category": "ajae",
+      "q": "벌이 문을 세게 열면?",
+      "a": "벌컥",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j465",
+      "category": "wordplay",
+      "q": "거짓말을 절대 안 하는 나물은?",
+      "a": "참나물",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j466",
+      "category": "wordplay",
+      "q": "소가 노래를 부르면?",
+      "a": "소송",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j467",
+      "category": "wordplay",
+      "q": "자동차가 좋아하는 꽃은?",
+      "a": "카네이션",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j468",
+      "category": "ajae",
+      "q": "벌이 잘못해서 혼나면 하는 것은?",
+      "a": "벌서기",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j469",
+      "category": "nonsense",
+      "q": "다리미가 제일 좋아하는 음식은?",
+      "a": "피자",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j470",
+      "category": "nonsense",
+      "q": "다리가 저릴 때 나타나는 동물은?",
+      "a": "쥐",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j471",
+      "category": "bujang",
+      "q": "빚이 많은 사람이 여름에 들고 다니는 것은?",
+      "a": "부채",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j472",
+      "category": "wordplay",
+      "q": "새가 줄을 안 서면?",
+      "a": "새치기",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j473",
+      "category": "nonsense",
+      "q": "양이 햇볕을 가릴 때 쓰는 것은?",
+      "a": "양산",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j474",
+      "category": "nonsense",
+      "q": "파가 여는 잔치는?",
+      "a": "파티",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j475",
+      "category": "wordplay",
+      "q": "새가 날다가 부딪힌 곳은?",
+      "a": "새벽",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j476",
+      "category": "ajae",
+      "q": "양이 타고 다니는 말은?",
+      "a": "양말",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j477",
+      "category": "ajae",
+      "q": "비가 웃으면?",
+      "a": "비웃음",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j478",
+      "category": "wordplay",
+      "q": "벌이 헬스장에서 하는 것은?",
+      "a": "벌크업",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j479",
+      "category": "wordplay",
+      "q": "반성문을 영어로 하면?",
+      "a": "글로벌",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j480",
+      "category": "wordplay",
+      "q": "이가 썩으면?",
+      "a": "이상해",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j481",
+      "category": "ajae",
+      "q": "자고 또 자는 과일은?",
+      "a": "자두",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j482",
+      "category": "nonsense",
+      "q": "마늘이 결혼하면 무엇이 될까?",
+      "a": "마눌",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j483",
+      "category": "ajae",
+      "q": "돼지가 빨래를 하면?",
+      "a": "돈세탁",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j484",
+      "category": "ajae",
+      "q": "얼음이 웃으면?",
+      "a": "빙그레",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j485",
+      "category": "ajae",
+      "q": "칼들이 모여서 추는 춤은?",
+      "a": "칼군무",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j486",
+      "category": "ajae",
+      "q": "감자가 진짜 열받으면?",
+      "a": "찐감자",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j487",
+      "category": "nonsense",
+      "q": "'만약'을 제일 좋아하는 음식은?",
+      "a": "라면",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j488",
+      "category": "nonsense",
+      "q": "스님이 가진 힘은?",
+      "a": "중력",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j489",
+      "category": "ajae",
+      "q": "고구마가 군대에 가면?",
+      "a": "군고구마",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j490",
+      "category": "wordplay",
+      "q": "오리가 입학하면 처음 듣는 것은?",
+      "a": "오리엔테이션",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j491",
+      "category": "ajae",
+      "q": "감이 잠들면?",
+      "a": "감자",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j492",
+      "category": "ajae",
+      "q": "산타 할아버지가 타는 차는?",
+      "a": "싼타페",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j493",
+      "category": "nonsense",
+      "q": "풍선이 좋아하는 음식은?",
+      "a": "빵",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j494",
+      "category": "wordplay",
+      "q": "왕이 타는 차는?",
+      "a": "킹카",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j495",
+      "category": "ajae",
+      "q": "인삼이 춤추면?",
+      "a": "삼바",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j496",
+      "category": "wordplay",
+      "q": "거짓말을 절대 안 하는 말은?",
+      "a": "정말",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j497",
+      "category": "ajae",
+      "q": "개가 사는 성은?",
+      "a": "개성",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j498",
+      "category": "ajae",
+      "q": "토끼가 종이를 붙일 때 쓰는 것은?",
+      "a": "토끼풀",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j499",
+      "category": "nonsense",
+      "q": "펭귄이 다니는 중학교는?",
+      "a": "냉방중",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j500",
+      "category": "wordplay",
+      "q": "물이 사는 집은?",
+      "a": "물집",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j501",
+      "category": "ajae",
+      "q": "말이 타는 차는?",
+      "a": "말차",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
+    },
+    {
+      "id": "j502",
+      "category": "ajae",
+      "q": "누에가 좋아하는 노래는?",
+      "a": "뽕짝",
+      "popularity": 3,
+      "dateAdded": "2026-12-21",
+      "batch": 6
     }
   ]
 }
